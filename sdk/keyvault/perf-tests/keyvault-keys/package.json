@@ -12,7 +12,7 @@
     "@azure/keyvault-keys": "^4.2.1",
     "dotenv": "^16.0.0",
     "@azure/identity": "^2.0.1",
-    "uuid": "^8.3.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/node": "^14.0.0",
