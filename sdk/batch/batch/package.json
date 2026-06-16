@@ -59,7 +59,7 @@
     "ts-node-dev": "^1.1.8",
     "typescript": "^3.9.10",
     "uglify-js": "^3.6.0",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "homepage": "https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/batch/batch",
   "repository": {
