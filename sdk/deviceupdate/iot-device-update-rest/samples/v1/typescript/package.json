@@ -33,7 +33,7 @@
     "@azure-rest/iot-device-update": "latest",
     "dotenv": "latest",
     "@azure/identity": "^2.0.1",
-    "uuid": "^8.3.0",
+    "uuid": "^14.0.1",
     "@azure/core-util": "^1.0.1"
   },
   "devDependencies": {
